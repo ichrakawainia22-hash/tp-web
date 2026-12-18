@@ -1,0 +1,28 @@
+h1{
+    color: blueviolet;
+    text-align: center;
+}
+header{
+    position: absolute;
+    background-color: beige;
+    top: 0%;
+    width: 98%;
+    height: 15%;
+}
+section{
+    position: absolute;
+    top: 15%;
+    width: 98%;
+    height: 70%;
+    background-color: blanchedalmond;
+
+}
+footer{
+    position: absolute;
+    top: 85%;
+    width: 98%;
+    background-color: beige;
+}
+p{
+    text-align: center;
+}
