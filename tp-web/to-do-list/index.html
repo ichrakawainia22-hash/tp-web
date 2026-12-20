@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Ma To-Do List</h1>
+    </header>
+
+    <main>
+        <section class="carte">
+
+            <!-- Formulaire pour ajouter une tâche -->
+            <form id="formulaire">
+                <label for="champ-tache">Nouvelle tâche</label>
+                <div class="ligne-ajout">
+                    <input type="text" id="champ-tache" placeholder="Écris ta tâche ici">
+                    <button type="submit">Ajouter</button>
+                </div>
+                <p id="erreur"></p>
+            </form>
+
+            <!-- Liste des tâches (remplie par le JavaScript) -->
+            <ul id="liste"></ul>
+
+            <!-- Nombre de tâches restantes -->
+            <p id="compteur"></p>
+
+        </section>
+    </main>
+<script src="java.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ichrak Awainia - CV / Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== Barre de navigation ===== -->
+    <header>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#formation">Parcours</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ===== Accueil ===== -->
+        <section id="accueil">
+            <div class="presentation">
+                <h1>Salut, je suis Ichrak Awainia</h1>
+                <p>
+                    Je suis étudiante en E-Business. Mon parcours a commencé par un baccalauréat
+                    en informatique, suivi d'une formation en Business Computing, ce qui me permet
+                    d'allier compétences techniques et vision business.
+                </p>
+                <a class="bouton" href="#projets">Voir mes projets</a>
+            </div>
+            <img src="profil-dark.png" alt="Photo de Ichrak Awainia" width="250" height="300">
+        </section>
+
+        <!-- ===== Chiffres ===== -->
+        <ul class="chiffres">
+            <li><strong>+2</strong><span>Année d'étude</span></li>
+            <li><strong>3</strong><span>Mini Projets</span></li>
+            <li><strong>0</strong><span>Stage réalisé</span></li>
+            <li><strong>3</strong><span>Langues parlées</span></li>
+        </ul>
+
+        <!-- ===== Parcours et expériences ===== -->
+        <section id="formation" class="carte">
+            <h2>Parcours et expériences</h2>
+            <div class="tableau-conteneur">
+                <table>
+                    <tr>
+                        <th>Formation</th>
+                        <th>Expérience</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <p><strong>2024/2025 :</strong><br>Baccalauréat informatique</p>
+                            <p><strong>2025/2026 :</strong><br>Licence en Business Computing</p>
+                            <p><strong>2026/2027 :</strong><br>Licence en Business Computing, spécialité E-Business</p>
+                        </td>
+                        <td>Pas encore</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== Compétences ===== -->
+        <section id="competences" class="carte">
+            <h2>Compétences</h2>
+
+            <div class="competence">
+                <p>HTML5 <span>90%</span></p>
+                <div class="fond-barre"><div class="barre" data-niveau="90"></div></div>
+            </div>
+            <div class="competence">
+                <p>CSS3 <span>80%</span></p>
+                <div class="fond-barre"><div class="barre" data-niveau="80"></div></div>
+            </div>
+            <div class="competence">
+                <p>Python <span>70%</span></p>
+                <div class="fond-barre"><div class="barre" data-niveau="70"></div></div>
+            </div>
+            <div class="competence">
+                <p>Java (programmation) <span>65%</span></p>
+                <div class="fond-barre"><div class="barre" data-niveau="65"></div></div>
+            </div>
+
+            <p><strong>Langues :</strong> Arabe, Français, Anglais</p>
+        </section>
+
+        <!-- ===== Projets ===== -->
+        <section id="projets">
+            <h2>Mes projets</h2>
+            <div class="projets-liste">
+                <article class="carte">
+                    <h3>Tous mes projets</h3>
+                    <p>La page d'accueil qui regroupe tous les mini-projets de programmation web.</p>
+                    <p>HTML - CSS</p>
+                    <a class="bouton" href="../index.html">Voir la page</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== Contact ===== -->
+        <section id="contact" class="carte">
+            <h2>Contact</h2>
+            <form id="formulaire" novalidate>
+                <label for="nom">Nom complet</label>
+                <input type="text" id="nom" placeholder="Votre nom">
+                <p class="erreur" id="erreur-nom"></p>
+
+                <label for="email">Adresse e-mail</label>
+                <input type="email" id="email" placeholder="exemple@email.com">
+                <p class="erreur" id="erreur-email"></p>
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" placeholder="Votre message"></textarea>
+                <p class="erreur" id="erreur-message"></p>
+
+                <button type="submit" class="bouton">Envoyer</button>
+                <p class="succes" id="succes"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- ===== Pied de page ===== -->
+    <footer>
+        <div>
+            <p><strong>AI</strong></p>
+            <p>Étudiante en E-Business - ESEN - La Manouba</p>
+        </div>
+        <div>
+            <a href="#accueil">Accueil</a>
+            <a href="#formation">Parcours</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div>
+            <p>Email : ichrakawainia22@gmail.com</p>
+        </div>
+    </footer>
+    <script src="java.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+/* ----- Couleurs (thème Nude) ----- */
+:root{
+    --fond: #ead3cc;
+    --carte: #f8eeea;
+    --ligne: #fffaf8;
+    --texte: #4a3733;
+    --accent: #a8786d;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--fond);
+    color: var(--texte);
+}
+
+/* ----- Titre ----- */
+header{
+    text-align: center;
+    padding: 30px 10px 0;
+}
+h1{
+    margin: 0;
+    color: var(--accent);
+}
+
+/* ----- Carte centrale ----- */
+main{
+    width: 90%;
+    max-width: 600px;
+    margin: 25px auto;
+}
+.carte{
+    background-color: var(--carte);
+    padding: 25px;
+    border-radius: 25px;
+}
+
+/* ----- Formulaire ----- */
+label{
+    font-weight: bold;
+}
+.ligne-ajout{
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+input[type="text"]{
+    flex: 1;
+    padding: 10px;
+    border: 2px solid var(--accent);
+    border-radius: 20px;
+    font-size: 1rem;
+}
+input.invalide{
+    border-color: red;
+}
+button{
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+#erreur{
+    color: red;
+    min-height: 20px;
+    margin: 5px 0 15px;
+}
+
+/* ----- Liste des tâches ----- */
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+li{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--ligne);
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 15px;
+}
+li span{
+    flex: 1;
+}
+li.terminee span{
+    text-decoration: line-through;     /* texte barré */
+    color: gray;
+}
+li button{
+    background-color: transparent;
+    color: var(--accent);
+    padding: 5px 10px;
+}
+
+/* ----- Compteur ----- */
+#compteur{
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ----- Mobile ----- */
+@media (max-width: 500px){
+    .ligne-ajout{
+        flex-direction: column;
+    }
+}
