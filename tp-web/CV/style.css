@@ -1,0 +1,299 @@
+/* =====================================================
+   CV / Portfolio - Ichrak Awainia
+   Style simple : fond plum, cartes beige, accent blueviolet
+   ===================================================== */
+
+/* ----- Couleurs (modifiables ici, au même endroit) ----- */
+:root{
+    --fond: plum;
+    --carte: beige;
+    --texte: black;
+    --titre: brown;
+    --menu: aliceblue;
+    --accent: blueviolet;
+}
+
+/* ----- Mode sombre : on change juste les couleurs ----- */
+body.sombre{
+    --fond: #3b2745;
+    --carte: #2d2d3a;
+    --texte: white;
+    --titre: #ffb4a2;
+    --menu: #1f1f2b;
+    --accent: #c9a7ff;
+}
+
+/* ----- Base ----- */
+*{
+    box-sizing: border-box;     /* le padding ne change pas la largeur */
+}
+html{
+    scroll-behavior: smooth;    /* défilement doux vers les sections */
+}
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--fond);
+    color: var(--texte);
+    line-height: 1.5;
+}
+main{
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;             /* centre le contenu */
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+h1, h2, h3{
+    margin-top: 0;
+}
+h2{
+    color: var(--titre);
+    font-size: 2rem;
+}
+section{
+    margin: 30px 0;
+}
+
+/* ----- Navigation ----- */
+header{
+    position: sticky;           /* la barre reste en haut */
+    top: 0;
+    z-index: 10;
+    padding: 10px;
+}
+nav{
+    background-color: var(--menu);
+    border-radius: 30px;
+    padding: 12px 20px;
+    display: flex;
+    flex-wrap: wrap;            /* les liens passent à la ligne sur mobile */
+    justify-content: center;
+    align-items: center;
+    gap: 10px 30px;
+}
+nav a{
+    color: var(--texte);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+nav a:hover{
+    color: var(--accent);
+    text-decoration: underline;
+}
+#bouton-theme{
+    border: 2px solid var(--accent);
+    background-color: transparent;
+    color: var(--texte);
+    border-radius: 20px;
+    padding: 4px 12px;
+    cursor: pointer;
+}
+
+/* ----- Boutons ----- */
+.bouton{
+    display: inline-block;
+    background-color: var(--accent);
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 22px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.bouton:hover{
+    opacity: 0.8;
+}
+
+/* ----- Accueil ----- */
+#accueil{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+.presentation{
+    flex: 1;
+    min-width: 280px;
+}
+#accueil img{
+    width: 250px;
+    border-radius: 30px;
+}
+
+/* ----- Chiffres ----- */
+.chiffres{
+    list-style: none;
+    padding: 0;
+    margin: 30px 0;
+    background-color: var(--carte);
+    border-radius: 40px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.chiffres li{
+    flex: 1;
+    min-width: 140px;
+    padding: 15px 10px;
+    text-align: center;
+    border-right: 1px solid var(--accent);
+}
+.chiffres li:last-child{
+    border-right: none;
+}
+.chiffres strong{
+    display: block;
+    font-size: 1.3rem;
+}
+
+/* ----- Cartes (blocs beige) ----- */
+.carte{
+    background-color: var(--carte);
+    padding: 20px;
+    border-radius: 20px;
+}
+
+/* ----- Tableau ----- */
+.tableau-conteneur{
+    overflow-x: auto;           /* scroll si le tableau est trop large */
+}
+table{
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+th, td{
+    padding: 12px 30px;
+    text-align: left;
+    vertical-align: top;
+}
+th + th, td + td{
+    border-left: 2px solid var(--accent);
+}
+
+/* ----- Compétences ----- */
+.competence p{
+    margin: 10px 0 5px;
+}
+.competence span{
+    float: right;
+    color: var(--accent);
+}
+.fond-barre{
+    background-color: #ddd;
+    border-radius: 10px;
+    height: 12px;
+}
+.barre{
+    background-color: var(--accent);
+    height: 12px;
+    border-radius: 10px;
+    width: 0;                           /* le JavaScript l'agrandit */
+    transition: width 1.5s;
+}
+
+/* ----- Projets ----- */
+.projets-liste{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.projets-liste .carte{
+    flex: 1;
+    min-width: 260px;
+}
+
+/* ----- Formulaire ----- */
+label{
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+input.invalide, textarea.invalide{
+    border-color: red;
+}
+.erreur{
+    color: red;
+    font-size: 0.85rem;
+    min-height: 1.2em;
+    margin: 4px 0 0;
+}
+.succes{
+    color: green;
+    font-weight: bold;
+}
+#formulaire .bouton{
+    margin-top: 15px;
+}
+
+/* ----- Pied de page ----- */
+footer{
+    background-color: var(--carte);
+    margin-top: 40px;
+    padding: 20px;
+    border-radius: 30px 30px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+    text-align: center;
+}
+footer a{
+    display: block;
+    color: var(--texte);
+    text-decoration: none;
+}
+footer a:hover{
+    color: var(--accent);
+}
+footer p{
+    margin: 4px 0;
+}
+
+/* ----- Bouton retour en haut ----- */
+#haut{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--accent);
+    color: white;
+    font-size: 1.3rem;
+    cursor: pointer;
+    display: none;              /* caché au début */
+}
+#haut.visible{
+    display: block;             /* le JavaScript l'affiche */
+}
+
+/* ----- Mobile ----- */
+@media (max-width: 600px){
+    h1{
+        font-size: 1.6rem;
+    }
+    .chiffres li{
+        min-width: 50%;         /* 2 chiffres par ligne */
+    }
+    .chiffres li:nth-child(2){
+        border-right: none;
+    }
+    th, td{
+        padding: 10px 12px;
+    }
+}

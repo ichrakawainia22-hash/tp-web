@@ -1,0 +1,154 @@
+/* ----- Couleurs (thème Menthe : vert clair + corail) ----- */
+:root{
+    --fond: #d9f2e8;
+    --carte: #ffffff;
+    --ligne: #eaf7f1;
+    --texte: #23423b;
+    --accent: #ff7a59;
+    --gagne: #1b9e77;
+    --perdu: #d6453d;
+    --egalite: #c28b00;
+}
+
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--fond);
+    color: var(--texte);
+}
+
+/* ----- Titre ----- */
+header{
+    text-align: center;
+    padding: 30px 10px 0;
+}
+h1{
+    margin: 0;
+    color: var(--accent);
+}
+header p{
+    margin: 5px 0 0;
+    color: #4d7a6e;
+}
+
+/* ----- Carte centrale ----- */
+main{
+    width: 90%;
+    max-width: 550px;
+    margin: 25px auto;
+}
+.carte{
+    background-color: var(--carte);
+    padding: 25px;
+    border-radius: 25px;
+    text-align: center;
+}
+h2{
+    font-size: 1.2rem;
+}
+
+/* ----- Scores ----- */
+.scores{
+    display: flex;
+    gap: 15px;
+}
+.score{
+    flex: 1;
+    background-color: var(--ligne);
+    padding: 10px;
+    border-radius: 15px;
+}
+.score p{
+    margin: 0;
+}
+.score p + p{
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+/* ----- Boutons de choix ----- */
+.choix{
+    display: flex;
+    gap: 12px;
+}
+.bouton-choix{
+    flex: 1;
+    background-color: var(--ligne);
+    color: var(--texte);
+    border: 3px solid transparent;
+    border-radius: 15px;
+    padding: 15px 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.bouton-choix:hover{
+    border-color: var(--accent);
+}
+.emoji{
+    display: block;
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+/* ----- Résultat ----- */
+.resultat{
+    margin: 25px 0;
+    padding: 15px;
+    background-color: var(--fond);
+    border-radius: 15px;
+    min-height: 90px;
+}
+.resultat p{
+    margin: 0;
+}
+#message{
+    margin-top: 8px;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+#message.gagne{
+    color: var(--gagne);
+}
+#message.perdu{
+    color: var(--perdu);
+}
+#message.egalite{
+    color: var(--egalite);
+}
+
+/* ----- Bouton Rejouer ----- */
+#reinitialiser{
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 30px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+#reinitialiser:hover{
+    opacity: 0.8;
+}
+
+/* ----- Pied de page ----- */
+footer{
+    text-align: center;
+    padding: 20px;
+}
+footer a{
+    color: var(--texte);
+}
+
+/* ----- Mobile ----- */
+@media (max-width: 450px){
+    .carte{
+        padding: 15px;
+    }
+    .emoji{
+        font-size: 2rem;
+    }
+}

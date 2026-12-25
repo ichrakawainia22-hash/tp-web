@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre - Feuille - Ciseaux</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Pierre - Feuille - Ciseaux</h1>
+        <p>Choisis ton coup et bats l'ordinateur !</p>
+    </header>
+
+    <main>
+        <section class="carte">
+
+            <!-- Les scores -->
+            <div class="scores">
+                <div class="score">
+                    <p>Joueur</p>
+                    <p id="score-joueur">0</p>
+                </div>
+                <div class="score">
+                    <p>Ordinateur</p>
+                    <p id="score-ordi">0</p>
+                </div>
+            </div>
+
+            <!-- Les 3 choix -->
+            <h2>Fais ton choix</h2>
+            <div class="choix">
+                <button type="button" class="bouton-choix" data-choix="pierre">
+                    <span class="emoji">✊</span>
+                    Pierre
+                </button>
+                <button type="button" class="bouton-choix" data-choix="feuille">
+                    <span class="emoji">✋</span>
+                    Feuille
+                </button>
+                <button type="button" class="bouton-choix" data-choix="ciseaux">
+                    <span class="emoji">✌️</span>
+                    Ciseaux
+                </button>
+            </div>
+
+            <!-- Le résultat de la manche -->
+            <div class="resultat">
+                <p id="detail">Clique sur un choix pour commencer.</p>
+                <p id="message"></p>
+            </div>
+
+            <button type="button" id="reinitialiser">Rejouer</button>
+
+        </section>
+    </main>
+
+    <footer>
+        <a href="../pageaccueil/index.html">← Retour à mes projets</a>
+    </footer>
+    <script src="java.js"></script>
+</body>
+</html>
